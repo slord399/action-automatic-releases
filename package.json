@@ -16,7 +16,7 @@
     "@actions/github": "^9.1.1",
     "@octokit/rest": "^22.0.1",
     "ajv": "^8.12.0",
-    "conventional-changelog-angular": "^9.4.0",
+    "conventional-changelog-angular": "^9.4.3",
     "conventional-commits-parser": "^7.1.6",
     "encoding": "^0.1.14",
     "globby": "^17.0.0",
